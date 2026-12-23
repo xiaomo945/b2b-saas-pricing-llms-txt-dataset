@@ -1,0 +1,3515 @@
+{
+  "datasetName": "top-50-b2b-saas-pricing-autorenewal-llms-live-snapshot",
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-23T02:50:49.327Z",
+  "liveApiEndpoint": "https://saas-pricing-geo-feed-api.f76560453.workers.dev/v1/audit/domain",
+  "summaryStats": {
+    "totalDomains": 50,
+    "auditedSuccessfully": 50,
+    "llmsTxtPresentCount": 42,
+    "llmsTxtSoft404Count": 1,
+    "llmsFullPresentCount": 13,
+    "gptBotAllowedCount": 48,
+    "ccBotBlockedCount": 2,
+    "jsonLdGraphCount": 11,
+    "ssrPricingVisibleCount": 19,
+    "autoRenewalDetectedCount": 4,
+    "avgAiReadinessScore": 58.7
+  },
+  "records": [
+    {
+      "rank": 1,
+      "category": "Payments & Billing",
+      "pricingModel": "Usage + Enterprise",
+      "domain": "stripe.com",
+      "auditedAt": "2026-12-23T02:50:35.783Z",
+      "aiReadinessScore": 65,
+      "grade": "B",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 290,
+        "byteLength": 65491
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65536
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "USD620 per month",
+            "amount": 620,
+            "period": "monthly"
+          },
+          {
+            "raw": "USD90 per month",
+            "amount": 90,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 90,
+        "highestPublicPrice": 620,
+        "hasFreeTier": false,
+        "hasFreeTrial": true,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "38bbc7a2333ce1a8",
+        "llmsHash": "76bd9bc065ecdf45",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 2,
+      "category": "Issue Tracking",
+      "pricingModel": "Per-Seat Tiered",
+      "domain": "linear.app",
+      "auditedAt": "2026-12-23T02:50:35.818Z",
+      "aiReadinessScore": 65,
+      "grade": "B",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 186,
+        "byteLength": 18212
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": false,
+        "soft404": true,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65532
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$10 per user",
+            "amount": 10,
+            "period": "monthly"
+          },
+          {
+            "raw": "$16 per user",
+            "amount": 16,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 10,
+        "highestPublicPrice": 16,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": true,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": true,
+        "buyerRiskScore": 10
+      },
+      "fingerprints": {
+        "pricingHash": "0bd6bb038a571dc7",
+        "llmsHash": "b8eca31ea566ecb0",
+        "termsHash": "57761913d8a7fbbe"
+      }
+    },
+    {
+      "rank": 3,
+      "category": "Frontend Cloud",
+      "pricingModel": "Per-Seat + Usage",
+      "domain": "vercel.com",
+      "auditedAt": "2026-12-23T02:50:35.821Z",
+      "aiReadinessScore": 75,
+      "grade": "B",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 115,
+        "byteLength": 15686
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 270
+      },
+      "jsonLd": {
+        "blockCount": 3,
+        "hasGraph": false,
+        "types": [
+          "Organization",
+          "Service",
+          "SoftwareApplication"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$0 /mo",
+            "amount": 0,
+            "period": "monthly"
+          },
+          {
+            "raw": "$20 /mo",
+            "amount": 20,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 0,
+        "highestPublicPrice": 20,
+        "hasFreeTier": true,
+        "hasFreeTrial": true,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "3b7147c0b044d735",
+        "llmsHash": "1f2d10b8f91a0d34",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 4,
+      "category": "Backend as a Service",
+      "pricingModel": "Tiered + Usage",
+      "domain": "supabase.com",
+      "auditedAt": "2026-12-23T02:50:35.823Z",
+      "aiReadinessScore": 90,
+      "grade": "A",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 682,
+        "byteLength": 65534
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 38,
+        "byteLength": 65463
+      },
+      "jsonLd": {
+        "blockCount": 4,
+        "hasGraph": false,
+        "types": [
+          "Organization",
+          "Service",
+          "SoftwareApplication",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$ 0 / mo",
+            "amount": 0,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 25 / mo",
+            "amount": 25,
+            "period": "monthly"
+          },
+          {
+            "raw": "$10/mo",
+            "amount": 10,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 599 / mo",
+            "amount": 599,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 0,
+        "highestPublicPrice": 599,
+        "hasFreeTier": true,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": true,
+        "buyerRiskScore": 10
+      },
+      "fingerprints": {
+        "pricingHash": "94506bd7fd844a4f",
+        "llmsHash": "0fc5eaa1c11e9936",
+        "termsHash": "57761913d8a7fbbe"
+      }
+    },
+    {
+      "rank": 5,
+      "category": "Edge Infrastructure",
+      "pricingModel": "Freemium + Usage",
+      "domain": "cloudflare.com",
+      "auditedAt": "2026-12-23T02:50:35.826Z",
+      "aiReadinessScore": 70,
+      "grade": "B",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 90,
+        "byteLength": 17168
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 105,
+        "byteLength": 65506
+      },
+      "jsonLd": {
+        "blockCount": 3,
+        "hasGraph": false,
+        "types": [
+          "Organization",
+          "WebPage",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": true,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 25
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "2738c1d0770b34b6",
+        "termsHash": "31ae18a2d9b3c8af"
+      }
+    },
+    {
+      "rank": 6,
+      "category": "Workspace & Docs",
+      "pricingModel": "Per-Seat Tiered",
+      "domain": "notion.so",
+      "auditedAt": "2026-12-23T02:50:35.828Z",
+      "aiReadinessScore": 85,
+      "grade": "A",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 48,
+        "byteLength": 6776
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 28
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": true,
+        "types": [
+          "Organization",
+          "SoftwareApplication",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$0 per seat",
+            "amount": 0,
+            "period": "monthly"
+          },
+          {
+            "raw": "$10 per seat",
+            "amount": 10,
+            "period": "monthly"
+          },
+          {
+            "raw": "$20 per seat",
+            "amount": 20,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 0,
+        "highestPublicPrice": 20,
+        "hasFreeTier": true,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "a4071e7fe7842878",
+        "llmsHash": "1a1caa4783c1f6fb",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 7,
+      "category": "Product Design",
+      "pricingModel": "Per-Seat Tiered",
+      "domain": "figma.com",
+      "auditedAt": "2026-12-23T02:50:35.831Z",
+      "aiReadinessScore": 0,
+      "grade": "D",
+      "robotsPolicy": {
+        "GPTBot": "disallow",
+        "ClaudeBot": "disallow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "disallow",
+        "CCBot": "disallow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 9586
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 9601
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "bf9e57917991617f",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 8,
+      "category": "Team Messaging",
+      "pricingModel": "Per-Seat Tiered",
+      "domain": "slack.com",
+      "auditedAt": "2026-12-23T02:50:35.833Z",
+      "aiReadinessScore": 45,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 165,
+        "byteLength": 40604
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 1726
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "bed78cf18ac0ef85",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 9,
+      "category": "CRM & Marketing",
+      "pricingModel": "Tiered + Contacts",
+      "domain": "hubspot.com",
+      "auditedAt": "2026-12-23T02:50:36.805Z",
+      "aiReadinessScore": 45,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 225,
+        "byteLength": 35509
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65534
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "e21739859f09c2df",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 10,
+      "category": "Observability",
+      "pricingModel": "Usage + Host",
+      "domain": "datadoghq.com",
+      "auditedAt": "2026-12-23T02:50:36.911Z",
+      "aiReadinessScore": 45,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 352,
+        "byteLength": 65467
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65302
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": true,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "f53ee6a6b3d5cc27",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 11,
+      "category": "Error Monitoring",
+      "pricingModel": "Tiered + Events",
+      "domain": "sentry.io",
+      "auditedAt": "2026-12-23T02:50:36.987Z",
+      "aiReadinessScore": 55,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 85,
+        "byteLength": 10353
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": false,
+        "soft404": true,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 27646
+      },
+      "jsonLd": {
+        "blockCount": 2,
+        "hasGraph": false,
+        "types": [
+          "Organization",
+          "WebPage"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "2de3de4a501e5225",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 12,
+      "category": "Product Analytics",
+      "pricingModel": "Usage-Based",
+      "domain": "posthog.com",
+      "auditedAt": "2026-12-23T02:50:37.453Z",
+      "aiReadinessScore": 60,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 271,
+        "byteLength": 33510
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 564,
+        "byteLength": 65462
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "546ba191bcfb8364",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 13,
+      "category": "Transactional Email",
+      "pricingModel": "Tiered + Volume",
+      "domain": "resend.com",
+      "auditedAt": "2026-12-23T02:50:37.502Z",
+      "aiReadinessScore": 100,
+      "grade": "A",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 72,
+        "byteLength": 17023
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 63,
+        "byteLength": 10732
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": true,
+        "types": [
+          "BreadcrumbList",
+          "Organization",
+          "SoftwareApplication",
+          "WebPage",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$20 / mo",
+            "amount": 20,
+            "period": "monthly"
+          },
+          {
+            "raw": "$30 / mo",
+            "amount": 30,
+            "period": "monthly"
+          },
+          {
+            "raw": "$150 / mo",
+            "amount": 150,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 20,
+        "highestPublicPrice": 150,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "61ab4bdc5eb1a439",
+        "llmsHash": "5230b3b7632c698e",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 14,
+      "category": "Authentication",
+      "pricingModel": "MAU Usage",
+      "domain": "clerk.com",
+      "auditedAt": "2026-12-23T02:50:37.817Z",
+      "aiReadinessScore": 90,
+      "grade": "A",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 62,
+        "byteLength": 7733
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 62,
+        "byteLength": 7733
+      },
+      "jsonLd": {
+        "blockCount": 2,
+        "hasGraph": false,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$0/mo",
+            "amount": 0,
+            "period": "monthly"
+          },
+          {
+            "raw": "$20 per month",
+            "amount": 20,
+            "period": "monthly"
+          },
+          {
+            "raw": "$0.02/mo",
+            "amount": 0.02,
+            "period": "monthly"
+          },
+          {
+            "raw": "$75/mo",
+            "amount": 75,
+            "period": "monthly"
+          },
+          {
+            "raw": "$10/mo",
+            "amount": 10,
+            "period": "monthly"
+          },
+          {
+            "raw": "$250 per month",
+            "amount": 250,
+            "period": "monthly"
+          },
+          {
+            "raw": "$100 /mo",
+            "amount": 100,
+            "period": "monthly"
+          },
+          {
+            "raw": "$85 /mo",
+            "amount": 85,
+            "period": "monthly"
+          },
+          {
+            "raw": "$1/mo",
+            "amount": 1,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 0,
+        "highestPublicPrice": 250,
+        "hasFreeTier": true,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": true,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": true,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": true,
+        "buyerRiskScore": 35
+      },
+      "fingerprints": {
+        "pricingHash": "8dff599613f5b0b6",
+        "llmsHash": "f451764a945cb7fd",
+        "termsHash": "b51dbabc98abf81d"
+      }
+    },
+    {
+      "rank": 15,
+      "category": "Serverless SQL",
+      "pricingModel": "Tiered + Compute",
+      "domain": "planetscale.com",
+      "auditedAt": "2026-12-23T02:50:38.315Z",
+      "aiReadinessScore": 75,
+      "grade": "B",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 186,
+        "byteLength": 31761
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 7460
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": false,
+        "types": [
+          "Organization"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$39/mo",
+            "amount": 39,
+            "period": "monthly"
+          },
+          {
+            "raw": "$5/mo",
+            "amount": 5,
+            "period": "monthly"
+          },
+          {
+            "raw": "$15/mo",
+            "amount": 15,
+            "period": "monthly"
+          },
+          {
+            "raw": "$50/mo",
+            "amount": 50,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 5,
+        "highestPublicPrice": 50,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": true,
+        "buyerRiskScore": 10
+      },
+      "fingerprints": {
+        "pricingHash": "e56a7c4a56ba945e",
+        "llmsHash": "b8eca31ea566ecb0",
+        "termsHash": "57761913d8a7fbbe"
+      }
+    },
+    {
+      "rank": 16,
+      "category": "Serverless Postgres",
+      "pricingModel": "Usage-Based",
+      "domain": "neon.tech",
+      "auditedAt": "2026-12-23T02:50:38.378Z",
+      "aiReadinessScore": 90,
+      "grade": "A",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 207,
+        "byteLength": 32953
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 148,
+        "byteLength": 65479
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": false,
+        "types": [
+          "Organization"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$ 16 /mo",
+            "amount": 16,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 932 /mo",
+            "amount": 932,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 16,
+        "highestPublicPrice": 932,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "c3d4004e6a702eab",
+        "llmsHash": "884ab9a4d09db40c",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 17,
+      "category": "Serverless Redis",
+      "pricingModel": "Usage-Based",
+      "domain": "upstash.com",
+      "auditedAt": "2026-12-23T02:50:38.538Z",
+      "aiReadinessScore": 100,
+      "grade": "A",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 35,
+        "byteLength": 8962
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 20,
+        "byteLength": 7124
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": true,
+        "types": [
+          "Organization",
+          "SoftwareApplication",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$10 / mo",
+            "amount": 10,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 200 /mo",
+            "amount": 200,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 10,
+        "highestPublicPrice": 200,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "04e05cffe6978f8b",
+        "llmsHash": "ee6c42262caa0a55",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 18,
+      "category": "Developer Productivity",
+      "pricingModel": "Per-Seat Tiered",
+      "domain": "raycast.com",
+      "auditedAt": "2026-12-23T02:50:38.621Z",
+      "aiReadinessScore": 90,
+      "grade": "A",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 162,
+        "byteLength": 33072
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 73,
+        "byteLength": 65338
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": false,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$ 10 / mo",
+            "amount": 10,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 20 / mo",
+            "amount": 20,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 50 / mo",
+            "amount": 50,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 0 / user",
+            "amount": 0,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 15 / user",
+            "amount": 15,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 25 / user",
+            "amount": 25,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 65 / user",
+            "amount": 65,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 96 / year",
+            "amount": 96,
+            "period": "annual"
+          },
+          {
+            "raw": "$ 192 / year",
+            "amount": 192,
+            "period": "annual"
+          },
+          {
+            "raw": "$ 480 / year",
+            "amount": 480,
+            "period": "annual"
+          },
+          {
+            "raw": "$ 144 / user",
+            "amount": 144,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 240 / user",
+            "amount": 240,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 0,
+        "highestPublicPrice": 480,
+        "hasFreeTier": true,
+        "hasFreeTrial": true,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "65f31f991256e695",
+        "llmsHash": "c0d2e9c15f9a24ef",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 19,
+      "category": "Async Video",
+      "pricingModel": "Per-Seat Tiered",
+      "domain": "loom.com",
+      "auditedAt": "2026-12-23T02:50:38.767Z",
+      "aiReadinessScore": 55,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "disallow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 0,
+        "byteLength": 907
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 8619
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": false,
+        "types": [
+          "Corporation"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$18 per user",
+            "amount": 18,
+            "period": "monthly"
+          },
+          {
+            "raw": "$24 per user",
+            "amount": 24,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 18,
+        "highestPublicPrice": 24,
+        "hasFreeTier": true,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "c0a72ccae8c85901",
+        "llmsHash": "0f04430d66a498c5",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 20,
+      "category": "Visual Collaboration",
+      "pricingModel": "Per-Seat Tiered",
+      "domain": "miro.com",
+      "auditedAt": "2026-12-23T02:50:38.785Z",
+      "aiReadinessScore": 40,
+      "grade": "D",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65524
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65524
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$ 8 /mo",
+            "amount": 8,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 20 /mo",
+            "amount": 20,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 8,
+        "highestPublicPrice": 20,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": true,
+        "buyerRiskScore": 10
+      },
+      "fingerprints": {
+        "pricingHash": "d64f6a602e5f7c87",
+        "llmsHash": "bf9e57917991617f",
+        "termsHash": "57761913d8a7fbbe"
+      }
+    },
+    {
+      "rank": 21,
+      "category": "Low-Code Database",
+      "pricingModel": "Per-Seat Tiered",
+      "domain": "airtable.com",
+      "auditedAt": "2026-12-23T02:50:39.067Z",
+      "aiReadinessScore": 20,
+      "grade": "D",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65532
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65532
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": true,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "bf9e57917991617f",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 22,
+      "category": "Workflow Automation",
+      "pricingModel": "Tiered + Tasks",
+      "domain": "zapier.com",
+      "auditedAt": "2026-12-23T02:50:39.076Z",
+      "aiReadinessScore": 100,
+      "grade": "A",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 103,
+        "byteLength": 17444
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 94,
+        "byteLength": 22064
+      },
+      "jsonLd": {
+        "blockCount": 2,
+        "hasGraph": true,
+        "types": [
+          "FAQPage",
+          "Organization",
+          "SoftwareApplication",
+          "WebPage",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$0 /mo",
+            "amount": 0,
+            "period": "monthly"
+          },
+          {
+            "raw": "$19.99 /mo",
+            "amount": 19.99,
+            "period": "monthly"
+          },
+          {
+            "raw": "$69 /mo",
+            "amount": 69,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 0,
+        "highestPublicPrice": 69,
+        "hasFreeTier": true,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": true,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": true,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": true,
+        "buyerRiskScore": 35
+      },
+      "fingerprints": {
+        "pricingHash": "0b27f104885afb38",
+        "llmsHash": "52493b6fc2b53134",
+        "termsHash": "b51dbabc98abf81d"
+      }
+    },
+    {
+      "rank": 23,
+      "category": "Workflow Automation",
+      "pricingModel": "Tiered + Ops",
+      "domain": "make.com",
+      "auditedAt": "2026-12-23T02:50:39.861Z",
+      "aiReadinessScore": 85,
+      "grade": "A",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 70,
+        "byteLength": 14343
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65524
+      },
+      "jsonLd": {
+        "blockCount": 2,
+        "hasGraph": true,
+        "types": [
+          "Organization",
+          "WebPage",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$0 /mo",
+            "amount": 0,
+            "period": "monthly"
+          },
+          {
+            "raw": "$12 /mo",
+            "amount": 12,
+            "period": "monthly"
+          },
+          {
+            "raw": "$21 /mo",
+            "amount": 21,
+            "period": "monthly"
+          },
+          {
+            "raw": "$38 /mo",
+            "amount": 38,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 0,
+        "highestPublicPrice": 38,
+        "hasFreeTier": true,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": true,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "dc5186f3a6eab772",
+        "llmsHash": "65a5fd1e3b9b144a",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 24,
+      "category": "Workflow Automation",
+      "pricingModel": "Executions Tiered",
+      "domain": "n8n.io",
+      "auditedAt": "2026-12-23T02:50:40.146Z",
+      "aiReadinessScore": 45,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 4,
+        "byteLength": 1153
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 147
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "6abf035b9fece8f7",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 25,
+      "category": "Internal Tools",
+      "pricingModel": "Per-Seat Tiered",
+      "domain": "retool.com",
+      "auditedAt": "2026-12-23T02:50:40.152Z",
+      "aiReadinessScore": 65,
+      "grade": "B",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 85,
+        "byteLength": 16935
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65532
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$ 0 / mo",
+            "amount": 0,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 10 / mo",
+            "amount": 10,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 5 / mo",
+            "amount": 5,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 50 / mo",
+            "amount": 50,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 15 / mo",
+            "amount": 15,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 0,
+        "highestPublicPrice": 50,
+        "hasFreeTier": false,
+        "hasFreeTrial": true,
+        "hasAnnualDiscount": true,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "f061cd855a92e1b7",
+        "llmsHash": "2de3de4a501e5225",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 26,
+      "category": "Visual Web Builder",
+      "pricingModel": "Site + Workspace",
+      "domain": "webflow.com",
+      "auditedAt": "2026-12-23T02:50:40.359Z",
+      "aiReadinessScore": 40,
+      "grade": "D",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 0,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 0
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 5568
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": true,
+        "types": [
+          "Organization",
+          "SoftwareApplication",
+          "WebPage",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "bf9e57917991617f",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 27,
+      "category": "Web Design & Hosting",
+      "pricingModel": "Site Tiered",
+      "domain": "framer.com",
+      "auditedAt": "2026-12-23T02:50:40.510Z",
+      "aiReadinessScore": 45,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 61,
+        "byteLength": 9824
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 9
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "87b6bde777a3dcb7",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 28,
+      "category": "Customer Support",
+      "pricingModel": "Seat + AI Resolution",
+      "domain": "intercom.com",
+      "auditedAt": "2026-12-23T02:50:40.799Z",
+      "aiReadinessScore": 45,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 145,
+        "byteLength": 21931
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65536
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "5864c4fd60886289",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 29,
+      "category": "Customer Support",
+      "pricingModel": "Per-Agent Tiered",
+      "domain": "zendesk.com",
+      "auditedAt": "2026-12-23T02:50:41.053Z",
+      "aiReadinessScore": 65,
+      "grade": "B",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 256,
+        "byteLength": 65355
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 48546
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$19/mo",
+            "amount": 19,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 19,
+        "highestPublicPrice": 19,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4343b741c396279e",
+        "llmsHash": "af186c7ea7837f80",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 30,
+      "category": "DevOps & Agile",
+      "pricingModel": "Per-User Tiered",
+      "domain": "atlassian.com",
+      "auditedAt": "2026-12-23T02:50:41.515Z",
+      "aiReadinessScore": 60,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 105,
+        "byteLength": 26567
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 121,
+        "byteLength": 35280
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "0f3ba643917f5450",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 31,
+      "category": "DevSecOps Platform",
+      "pricingModel": "Per-User Tiered",
+      "domain": "gitlab.com",
+      "auditedAt": "2026-12-23T02:50:41.768Z",
+      "aiReadinessScore": 20,
+      "grade": "D",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 403,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 5443
+      },
+      "llmsFullStatus": {
+        "httpStatus": 403,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 5445
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "bf9e57917991617f",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 32,
+      "category": "AppSec",
+      "pricingModel": "Per-Dev Tiered",
+      "domain": "snyk.io",
+      "auditedAt": "2026-12-23T02:50:41.828Z",
+      "aiReadinessScore": 65,
+      "grade": "B",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 105,
+        "byteLength": 23990
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 10528
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$25/mo",
+            "amount": 25,
+            "period": "monthly"
+          },
+          {
+            "raw": "$0 / mo",
+            "amount": 0,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 0,
+        "highestPublicPrice": 25,
+        "hasFreeTier": true,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "5a1524a3056d5ee4",
+        "llmsHash": "3df4e3be28511c2c",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 33,
+      "category": "Search API",
+      "pricingModel": "Usage-Based",
+      "domain": "algolia.com",
+      "auditedAt": "2026-12-23T02:50:42.252Z",
+      "aiReadinessScore": 55,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 27,
+        "byteLength": 7865
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 11529
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": false,
+        "types": [
+          "Organization",
+          "SpeakableSpecification",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "c846ceb26b893f4e",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 34,
+      "category": "Communications API",
+      "pricingModel": "Usage-Based",
+      "domain": "twilio.com",
+      "auditedAt": "2026-12-23T02:50:42.258Z",
+      "aiReadinessScore": 55,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 262,
+        "byteLength": 65422
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65519
+      },
+      "jsonLd": {
+        "blockCount": 2,
+        "hasGraph": false,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "48adc238f4946c40",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 35,
+      "category": "Identity Platform",
+      "pricingModel": "MAU Tiered",
+      "domain": "auth0.com",
+      "auditedAt": "2026-12-23T02:50:43.076Z",
+      "aiReadinessScore": 80,
+      "grade": "B",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 47,
+        "byteLength": 7516
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 6,
+        "byteLength": 65489
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": true,
+        "types": [
+          "BreadcrumbList",
+          "Organization",
+          "SoftwareApplication",
+          "WebPage",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "d5ed03c3df25d0b6",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 36,
+      "category": "Enterprise IAM",
+      "pricingModel": "Per-User Enterprise",
+      "domain": "okta.com",
+      "auditedAt": "2026-12-23T02:50:43.160Z",
+      "aiReadinessScore": 45,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 542,
+        "byteLength": 65497
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 29469
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": true,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "5b454e1f42ffacc6",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 37,
+      "category": "Data Cloud",
+      "pricingModel": "Compute Credits",
+      "domain": "snowflake.com",
+      "auditedAt": "2026-12-23T02:50:43.556Z",
+      "aiReadinessScore": 20,
+      "grade": "D",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 60
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 60
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "bf9e57917991617f",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 38,
+      "category": "Data & AI Lakehouse",
+      "pricingModel": "DBU Usage",
+      "domain": "databricks.com",
+      "auditedAt": "2026-12-23T02:50:43.561Z",
+      "aiReadinessScore": 60,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 55,
+        "byteLength": 12809
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 143,
+        "byteLength": 29346
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "d98015fc3dd4eefc",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 39,
+      "category": "Product Analytics",
+      "pricingModel": "Events Tiered",
+      "domain": "mixpanel.com",
+      "auditedAt": "2026-12-23T02:50:43.624Z",
+      "aiReadinessScore": 65,
+      "grade": "B",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 13,
+        "byteLength": 1879
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 3167
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": true,
+        "types": [
+          "Organization",
+          "SoftwareApplication",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "a25189465960ec9e",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 40,
+      "category": "Digital Analytics",
+      "pricingModel": "MTU Tiered",
+      "domain": "amplitude.com",
+      "auditedAt": "2026-12-23T02:50:44.244Z",
+      "aiReadinessScore": 80,
+      "grade": "B",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 97,
+        "byteLength": 9817
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 34,
+        "byteLength": 7488
+      },
+      "jsonLd": {
+        "blockCount": 2,
+        "hasGraph": true,
+        "types": [
+          "SoftwareApplication",
+          "VideoObject",
+          "WebPage"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "e616ae7395fae495",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 41,
+      "category": "Customer Data Platform",
+      "pricingModel": "MTU Tiered",
+      "domain": "segment.com",
+      "auditedAt": "2026-12-23T02:50:44.420Z",
+      "aiReadinessScore": 20,
+      "grade": "D",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": false,
+        "soft404": true,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65534
+      },
+      "llmsFullStatus": {
+        "httpStatus": 200,
+        "present": false,
+        "soft404": true,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65534
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "7590449cd43f0844",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 42,
+      "category": "Data Pipelines",
+      "pricingModel": "MAR Usage",
+      "domain": "fivetran.com",
+      "auditedAt": "2026-12-23T02:50:45.393Z",
+      "aiReadinessScore": 45,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 299,
+        "byteLength": 65536
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 6605
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": true,
+        "hasFreeTrial": true,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "61ec7e8f5f7a9921",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 43,
+      "category": "Scheduling",
+      "pricingModel": "Per-Seat Tiered",
+      "domain": "calendly.com",
+      "auditedAt": "2026-12-23T02:50:45.555Z",
+      "aiReadinessScore": 65,
+      "grade": "B",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "disallow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 65,
+        "byteLength": 11888
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65534
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": true,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "31690f6ecb0fc094",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 44,
+      "category": "Forms & Surveys",
+      "pricingModel": "Responses Tiered",
+      "domain": "typeform.com",
+      "auditedAt": "2026-12-23T02:50:45.564Z",
+      "aiReadinessScore": 55,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 23,
+        "byteLength": 4720
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65532
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": false,
+        "types": [
+          "Organization"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "ae230e574cb7e182",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 45,
+      "category": "E-Signature",
+      "pricingModel": "Per-User + Envelopes",
+      "domain": "docusign.com",
+      "auditedAt": "2026-12-23T02:50:45.827Z",
+      "aiReadinessScore": 60,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65536
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65536
+      },
+      "jsonLd": {
+        "blockCount": 1,
+        "hasGraph": true,
+        "types": [
+          "Organization",
+          "WebPage",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": true,
+        "extractedPrices": [
+          {
+            "raw": "$ 11 /mo",
+            "amount": 11,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 30 /user",
+            "amount": 30,
+            "period": "monthly"
+          },
+          {
+            "raw": "$ 45 /user",
+            "amount": 45,
+            "period": "monthly"
+          }
+        ],
+        "lowestPublicPrice": 11,
+        "highestPublicPrice": 45,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "89472c072827b795",
+        "llmsHash": "bf9e57917991617f",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 46,
+      "category": "Document Automation",
+      "pricingModel": "Per-Seat Tiered",
+      "domain": "pandadoc.com",
+      "auditedAt": "2026-12-23T02:50:46.304Z",
+      "aiReadinessScore": 45,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 111,
+        "byteLength": 14894
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 8302
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": true
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "218cfae6c908c9ac",
+        "termsHash": "9ce9f3a84276fc62"
+      }
+    },
+    {
+      "rank": 47,
+      "category": "Revenue Intelligence",
+      "pricingModel": "Contact Sales",
+      "domain": "gong.io",
+      "auditedAt": "2026-12-23T02:50:46.394Z",
+      "aiReadinessScore": 45,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 108,
+        "byteLength": 20851
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65536
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "1e84c13ac52ee939",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 48,
+      "category": "Sales Intelligence",
+      "pricingModel": "Per-Seat + Credits",
+      "domain": "apollo.io",
+      "auditedAt": "2026-12-23T02:50:46.609Z",
+      "aiReadinessScore": 45,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 206,
+        "byteLength": 37809
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 65535
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": true,
+        "hasFreeTrial": true,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": true,
+        "autoRenewalDetected": true,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": true,
+        "buyerRiskScore": 35
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "9e1408bc8d823aff",
+        "termsHash": "b51dbabc98abf81d"
+      }
+    },
+    {
+      "rank": 49,
+      "category": "GTM Data Enrichment",
+      "pricingModel": "Credits Tiered",
+      "domain": "clay.com",
+      "auditedAt": "2026-12-23T02:50:47.426Z",
+      "aiReadinessScore": 55,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 61,
+        "byteLength": 10297
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 42838
+      },
+      "jsonLd": {
+        "blockCount": 2,
+        "hasGraph": false,
+        "types": [
+          "SoftwareApplication",
+          "WebSite"
+        ]
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": true,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "87b6bde777a3dcb7",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    },
+    {
+      "rank": 50,
+      "category": "Web Scraping & Actors",
+      "pricingModel": "Platform Credits + PPE",
+      "domain": "apify.com",
+      "auditedAt": "2026-12-23T02:50:47.666Z",
+      "aiReadinessScore": 45,
+      "grade": "C",
+      "robotsPolicy": {
+        "GPTBot": "allow",
+        "ClaudeBot": "allow",
+        "PerplexityBot": "allow",
+        "OAI-SearchBot": "allow",
+        "Google-Extended": "allow",
+        "CCBot": "allow"
+      },
+      "llmsTxtStatus": {
+        "httpStatus": 200,
+        "present": true,
+        "soft404": false,
+        "hasH1": true,
+        "linkCount": 75,
+        "byteLength": 18115
+      },
+      "llmsFullStatus": {
+        "httpStatus": 404,
+        "present": false,
+        "soft404": false,
+        "hasH1": false,
+        "linkCount": 0,
+        "byteLength": 208
+      },
+      "jsonLd": {
+        "blockCount": 0,
+        "hasGraph": false,
+        "types": []
+      },
+      "pricingSummary": {
+        "ssrPricesVisible": false,
+        "extractedPrices": [],
+        "lowestPublicPrice": null,
+        "highestPublicPrice": null,
+        "hasFreeTier": false,
+        "hasFreeTrial": false,
+        "hasAnnualDiscount": false,
+        "hasContactSalesEnterprise": false
+      },
+      "autoRenewalSignals": {
+        "termsFetched": false,
+        "autoRenewalDetected": false,
+        "cancellationNoticeDays": null,
+        "unilateralPriceChangeClause": false,
+        "nonRefundableClause": false,
+        "buyerRiskScore": 0
+      },
+      "fingerprints": {
+        "pricingHash": "4f53cda18c2baa0c",
+        "llmsHash": "b0aec5539bb1e220",
+        "termsHash": "d2f602f2acf0bf82"
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+# Top 50 B2B SaaS Pricing, Auto-Renewal & `llms.txt` AI-Readiness Dataset (JSON + CSV)
+
+Open-source live snapshot of **50 leading B2B SaaS domains** audited across 6 public endpoints (`/`, `/robots.txt`, `/llms.txt`, `/llms-full.txt`, `/pricing`, `/terms`), powered by the **Live B2B SaaS Pricing, Auto-Renewal & `llms.txt` Data Feed API**.
+
+- **Live Hosted API (Free Sandbox: 10 calls/day/IP, zero signup)**: `https://saas-pricing-geo-feed-api.f76560453.workers.dev`
+- **Free 50-Domain Benchmark JSON Endpoint**: `https://saas-pricing-geo-feed-api.f76560453.workers.dev/v1/feed/sample`
+- **OpenAPI 3.1 Spec**: `https://saas-pricing-geo-feed-api.f76560453.workers.dev/openapi.json`
+- **Apify Store Pay-Per-Event (PPE) Mode**: `$0.02` per audited SaaS domain (80% developer revenue share, zero infrastructure to manage)
+
+## Key Findings from the Live 50-Domain Crawl (`2026-12-23`)
+| Metric | Result (n = 50) | Share |
+|---|---:|---:|
+| Valid `/llms.txt` present | 42 / 50 | 84% |
+| `/llms.txt` Soft-404 (HTML returned with HTTP 200) | 1 / 50 | 2% |
+| Valid `/llms-full.txt` present | 13 / 50 | 26% |
+| `GPTBot` allowed in `robots.txt` | 48 / 50 | 96% |
+| `CCBot` explicitly blocked | 2 / 50 | 4% |
+| Structured JSON-LD `@graph` detected | 11 / 50 | 22% |
+| Transparent SSR public pricing visible on `/pricing` | 19 / 50 | 38% |
+| Auto-renewal clause detected on `/terms` | 4 / 50 | 8% |
+| Average AI-Readiness Score | **58.7 / 100** | C+ |
+
+## Sample Preview (Full 50-Row Files in `data/`)
+Download the complete dataset in [`data/top-50-b2b-saas-live-snapshot.json`](./data/top-50-b2b-saas-live-snapshot.json) or [`data/top-50-b2b-saas-live-snapshot.csv`](./data/top-50-b2b-saas-live-snapshot.csv).
+
+| Rank | Domain | Category | Score | Grade | `/llms.txt` | `/llms-full.txt` | `GPTBot` | JSON-LD `@graph` | SSR Pricing | Public Price Range |
+|---:|---|---|---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
+| 1 | `stripe.com` | Payments & Billing | 65 | B | Yes | No | allow | No | Yes | `$90 - $620` |
+| 2 | `linear.app` | Issue Tracking | 65 | B | Yes | No | allow | No | Yes | `$10 - $16` |
+| 3 | `vercel.com` | Frontend Cloud | 75 | B | Yes | No | allow | No | Yes | `$0 - $20` |
+| 4 | `supabase.com` | Backend as a Service | 90 | A | Yes | Yes | allow | No | Yes | `$0 - $599` |
+| 5 | `cloudflare.com` | Edge Infrastructure | 70 | B | Yes | Yes | allow | No | No | Hidden / JS |
+| 6 | `notion.so` | Workspace & Docs | 85 | A | Yes | No | allow | Yes | Yes | `$0 - $20` |
+| 7 | `figma.com` | Product Design | 0 | D | No | No | disallow | No | No | Hidden / JS |
+| 13 | `resend.com` | Transactional Email | 100 | A | Yes | Yes | allow | Yes | Yes | `$20 - $150` |
+| 17 | `upstash.com` | Serverless Redis | 100 | A | Yes | Yes | allow | Yes | Yes | `$10 - $200` |
+| 22 | `zapier.com` | Workflow Automation | 100 | A | Yes | Yes | allow | Yes | Yes | `$0 - $69` |
+
+## 1-Line Live Query (Audit Any B2B SaaS Domain Right Now)
+```bash
+curl -s -X POST https://saas-pricing-geo-feed-api.f76560453.workers.dev/v1/audit/domain \
+  -H "Content-Type: application/json" \
+  -d '{"domain":"stripe.com"}'
+```
+Or run the included zero-dependency script:
+```bash
+node scripts/query-live.mjs linear.app
+```
+
+## Weekly Full-Catalog Subscriptions & Diff Feeds (Cancel Anytime)
+Need weekly automated monitoring across 200 to 1,000+ B2B SaaS competitors with deterministic JSON Diff alerts (`POST /v1/diff/snapshots`) for price hikes, `llms.txt` regressions, and auto-renewal notice window changes?
+
+All plans authenticate directly with your **Creem Native License Key** (`Authorization: Bearer <KEY>`, monthly or annual recurring, cancel anytime):
+- **Monitor Plan** (200 domains/week, 5,000 live API calls/mo): [**$99/mo**](https://www.creem.io/product/prod_6tPxTjCQTVN9xKr8bw54nO) | [**$990/yr**](https://www.creem.io/product/prod_3EB3oFkgjwS3S7EslV9p5y)
+- **Intelligence Plan** (1,000 domains/week, 25,000 live API calls/mo + Weekly Diff Engine): [**$299/mo**](https://www.creem.io/product/prod_12aQhVsFVMnlGT1yOnT8Eq) | [**$2,990/yr**](https://www.creem.io/product/prod_26V5rAaQomTLkQPRu8xP83)
+- **Agency Pro All-Access ($499/mo)**: automatically unlocks Intelligence (25,000 calls/mo) across all hosted APIs.
+- **Pay-Per-Event (Apify Actor)**: `$0.02` per audited domain + `$0.005` per snapshot diff.
+
+## License
+MIT (see [LICENSE](./LICENSE)).

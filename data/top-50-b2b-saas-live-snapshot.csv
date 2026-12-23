@@ -1,0 +1,51 @@
+rank,domain,category,aiReadinessScore,grade,llmsTxtPresent,llmsTxtSoft404,llmsFullPresent,gptBot,claudeBot,ccBot,jsonLdHasGraph,ssrPricesVisible,lowestPublicPrice,highestPublicPrice,autoRenewalDetected,cancellationNoticeDays,buyerRiskScore,auditedAt
+1,stripe.com,Payments & Billing,65,B,true,false,false,allow,allow,allow,false,true,90,620,false,,0,2026-12-23T02:50:35.783Z
+2,linear.app,Issue Tracking,65,B,true,false,false,allow,allow,allow,false,true,10,16,false,,10,2026-12-23T02:50:35.818Z
+3,vercel.com,Frontend Cloud,75,B,true,false,false,allow,allow,allow,false,true,0,20,false,,0,2026-12-23T02:50:35.821Z
+4,supabase.com,Backend as a Service,90,A,true,false,true,allow,allow,allow,false,true,0,599,false,,10,2026-12-23T02:50:35.823Z
+5,cloudflare.com,Edge Infrastructure,70,B,true,false,true,allow,allow,allow,false,false,,,true,,25,2026-12-23T02:50:35.826Z
+6,notion.so,Workspace & Docs,85,A,true,false,false,allow,allow,allow,true,true,0,20,false,,0,2026-12-23T02:50:35.828Z
+7,figma.com,Product Design,0,D,false,false,false,disallow,disallow,disallow,false,false,,,false,,0,2026-12-23T02:50:35.831Z
+8,slack.com,Team Messaging,45,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:35.833Z
+9,hubspot.com,CRM & Marketing,45,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:36.805Z
+10,datadoghq.com,Observability,45,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:36.911Z
+11,sentry.io,Error Monitoring,55,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:36.987Z
+12,posthog.com,Product Analytics,60,C,true,false,true,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:37.453Z
+13,resend.com,Transactional Email,100,A,true,false,true,allow,allow,allow,true,true,20,150,false,,0,2026-12-23T02:50:37.502Z
+14,clerk.com,Authentication,90,A,true,false,true,allow,allow,allow,false,true,0,250,true,,35,2026-12-23T02:50:37.817Z
+15,planetscale.com,Serverless SQL,75,B,true,false,false,allow,allow,allow,false,true,5,50,false,,10,2026-12-23T02:50:38.315Z
+16,neon.tech,Serverless Postgres,90,A,true,false,true,allow,allow,allow,false,true,16,932,false,,0,2026-12-23T02:50:38.378Z
+17,upstash.com,Serverless Redis,100,A,true,false,true,allow,allow,allow,true,true,10,200,false,,0,2026-12-23T02:50:38.538Z
+18,raycast.com,Developer Productivity,90,A,true,false,true,allow,allow,allow,false,true,0,480,false,,0,2026-12-23T02:50:38.621Z
+19,loom.com,Async Video,55,C,true,false,false,disallow,allow,allow,false,true,18,24,false,,0,2026-12-23T02:50:38.767Z
+20,miro.com,Visual Collaboration,40,D,false,false,false,allow,allow,allow,false,true,8,20,false,,10,2026-12-23T02:50:38.785Z
+21,airtable.com,Low-Code Database,20,D,false,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:39.067Z
+22,zapier.com,Workflow Automation,100,A,true,false,true,allow,allow,allow,true,true,0,69,true,,35,2026-12-23T02:50:39.076Z
+23,make.com,Workflow Automation,85,A,true,false,false,allow,allow,allow,true,true,0,38,false,,0,2026-12-23T02:50:39.861Z
+24,n8n.io,Workflow Automation,45,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:40.146Z
+25,retool.com,Internal Tools,65,B,true,false,false,allow,allow,allow,false,true,0,50,false,,0,2026-12-23T02:50:40.152Z
+26,webflow.com,Visual Web Builder,40,D,false,false,false,allow,allow,allow,true,false,,,false,,0,2026-12-23T02:50:40.359Z
+27,framer.com,Web Design & Hosting,45,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:40.510Z
+28,intercom.com,Customer Support,45,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:40.799Z
+29,zendesk.com,Customer Support,65,B,true,false,false,allow,allow,allow,false,true,19,19,false,,0,2026-12-23T02:50:41.053Z
+30,atlassian.com,DevOps & Agile,60,C,true,false,true,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:41.515Z
+31,gitlab.com,DevSecOps Platform,20,D,false,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:41.768Z
+32,snyk.io,AppSec,65,B,true,false,false,allow,allow,allow,false,true,0,25,false,,0,2026-12-23T02:50:41.828Z
+33,algolia.com,Search API,55,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:42.252Z
+34,twilio.com,Communications API,55,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:42.258Z
+35,auth0.com,Identity Platform,80,B,true,false,true,allow,allow,allow,true,false,,,false,,0,2026-12-23T02:50:43.076Z
+36,okta.com,Enterprise IAM,45,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:43.160Z
+37,snowflake.com,Data Cloud,20,D,false,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:43.556Z
+38,databricks.com,Data & AI Lakehouse,60,C,true,false,true,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:43.561Z
+39,mixpanel.com,Product Analytics,65,B,true,false,false,allow,allow,allow,true,false,,,false,,0,2026-12-23T02:50:43.624Z
+40,amplitude.com,Digital Analytics,80,B,true,false,true,allow,allow,allow,true,false,,,false,,0,2026-12-23T02:50:44.244Z
+41,segment.com,Customer Data Platform,20,D,false,true,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:44.420Z
+42,fivetran.com,Data Pipelines,45,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:45.393Z
+43,calendly.com,Scheduling,65,B,true,false,false,allow,allow,disallow,true,false,,,false,,0,2026-12-23T02:50:45.555Z
+44,typeform.com,Forms & Surveys,55,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:45.564Z
+45,docusign.com,E-Signature,60,C,false,false,false,allow,allow,allow,true,true,11,45,false,,0,2026-12-23T02:50:45.827Z
+46,pandadoc.com,Document Automation,45,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:46.304Z
+47,gong.io,Revenue Intelligence,45,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:46.394Z
+48,apollo.io,Sales Intelligence,45,C,true,false,false,allow,allow,allow,false,false,,,true,,35,2026-12-23T02:50:46.609Z
+49,clay.com,GTM Data Enrichment,55,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:47.426Z
+50,apify.com,Web Scraping & Actors,45,C,true,false,false,allow,allow,allow,false,false,,,false,,0,2026-12-23T02:50:47.666Z
