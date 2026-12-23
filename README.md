@@ -1,5 +1,11 @@
 # Top 50 B2B SaaS Pricing, Auto-Renewal & `llms.txt` AI-Readiness Dataset (JSON + CSV)
 
+<!-- TOP_CHECKOUT_BAR_V1 -->
+> **Try Live in 3 Seconds (Zero Login, 50-Domain JSON Sample):** `curl -sS https://pricing-api.tryouraitools.com/v1/feed/sample` | [API Portal & Postman Collection](https://pricing-api.tryouraitools.com/claim?utm_source=github&utm_medium=readme_top&utm_campaign=b2b-saas-pricing-llms-txt-dataset)
+> **1-Click Production Keys (Instant Creem Checkout):** [**$9 Starter Pass**](https://www.creem.io/product/prod_2yrRHr0OZdowtBmDmryynL) | [**Claim API Key & Plans ($99/mo+)**](https://pricing-api.tryouraitools.com/claim?utm_source=github&utm_medium=readme_top&utm_campaign=b2b-saas-pricing-llms-txt-dataset) | [**$499/yr Agency Pro (All Vaults + Scale API)**](https://www.creem.io/product/prod_2F40OK7wnPEyt60UpleMal)
+<!-- /TOP_CHECKOUT_BAR_V1 -->
+
+
 Open-source live snapshot of **50 leading B2B SaaS domains** audited across 6 public endpoints (`/`, `/robots.txt`, `/llms.txt`, `/llms-full.txt`, `/pricing`, `/terms`), powered by the **Live B2B SaaS Pricing, Auto-Renewal & `llms.txt` Data Feed API**.
 
 - **Live Hosted API (Free Sandbox: 10 calls/day/IP, zero signup)**: `https://saas-pricing-geo-feed-api.f76560453.workers.dev`
