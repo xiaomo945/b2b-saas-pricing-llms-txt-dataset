@@ -64,3 +64,7 @@ All plans authenticate directly with your **Creem Native License Key** (`Authori
 
 ## License
 MIT (see [LICENSE](./LICENSE)).
+
+## Free Import-Ready n8n Workflow Blueprint (EXP-001)
+- **Free 9-Node Daily B2B Competitor Pricing Monitor n8n JSON Blueprint (Public Gist)**: https://gist.github.com/xiaomo945/c142fb701cf01828996fc5e1ed103a1c
+- **Full 10-Blueprint Enterprise n8n Compliance & Ops Pack (DK16, $49 One-Time ZIP)**: [Instant Creem Checkout](https://www.creem.io/product/prod_47cytc2hCWUxMnOO0W0FTF) | [Instant ZIP Claim Portal](https://tryouraitools.com/kit/?product=dk16)
