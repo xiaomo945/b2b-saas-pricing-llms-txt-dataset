@@ -1,6 +1,6 @@
 # Top 50 B2B SaaS Pricing, Auto-Renewal & `llms.txt` AI-Readiness Dataset (JSON + CSV)
 
-> **Founder Quick-Start Compliance Starter Pack ($9 on Gumroad)**: Prefer 1-click templates, checklists, and pre-built audit sheets? Grab the [$9 Starter Pack on Gumroad](https://9062378722276.gumroad.com/l/2027-founder-quickstart-compliance-starter-pack) or explore zero-upload tools at [TryOurAITools](https://tryouraitools.com/kit/).
+> **Founder Quick-Start Compliance Starter Pack ($9 on Gumroad)**: Prefer 1-click templates, checklists, and pre-built audit sheets? Grab the [$9 Starter Pack on Gumroad](https://9062378722276.gumroad.com/l/2027-founder-quickstart-compliance-starter-pack) or explore zero-upload tools at [TryOurAITools](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=exp1).
 
 <!-- TOP_CHECKOUT_BAR_V1 -->
 > **Try Live in 3 Seconds (Zero Login, 50-Domain JSON Sample):** `curl -sS https://pricing-api.tryouraitools.com/v1/feed/sample` | [API Portal & Postman Collection](https://pricing-api.tryouraitools.com/claim?utm_source=github&utm_medium=readme_top&utm_campaign=b2b-saas-pricing-llms-txt-dataset)
