@@ -2,7 +2,7 @@
 // Usage: node scripts/query-live.mjs stripe.com
 
 const domain = process.argv[2] || 'stripe.com';
-const API_URL = 'https://saas-pricing-geo-feed-api.f76560453.workers.dev/v1/audit/domain';
+const API_URL = 'https://pricing-api.tryouraitools.com/v1/audit/domain';
 
 const headers = {
   'Content-Type': 'application/json',

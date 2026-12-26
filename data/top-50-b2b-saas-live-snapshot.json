@@ -2,7 +2,7 @@
   "datasetName": "top-50-b2b-saas-pricing-autorenewal-llms-live-snapshot",
   "schemaVersion": "1.0.0",
   "generatedAt": "2026-12-23T02:50:49.327Z",
-  "liveApiEndpoint": "https://saas-pricing-geo-feed-api.f76560453.workers.dev/v1/audit/domain",
+  "liveApiEndpoint": "https://pricing-api.tryouraitools.com/v1/audit/domain",
   "summaryStats": {
     "totalDomains": 50,
     "auditedSuccessfully": 50,

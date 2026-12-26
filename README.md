@@ -12,9 +12,9 @@
 
 Open-source live snapshot of **50 leading B2B SaaS domains** audited across 6 public endpoints (`/`, `/robots.txt`, `/llms.txt`, `/llms-full.txt`, `/pricing`, `/terms`), powered by the **Live B2B SaaS Pricing, Auto-Renewal & `llms.txt` Data Feed API**.
 
-- **Live Hosted API (Free Sandbox: 10 calls/day/IP, zero signup)**: `https://saas-pricing-geo-feed-api.f76560453.workers.dev`
-- **Free 50-Domain Benchmark JSON Endpoint**: `https://saas-pricing-geo-feed-api.f76560453.workers.dev/v1/feed/sample`
-- **OpenAPI 3.1 Spec**: `https://saas-pricing-geo-feed-api.f76560453.workers.dev/openapi.json`
+- **Live Hosted API (Free Sandbox: 10 calls/day/IP, zero signup)**: `https://pricing-api.tryouraitools.com`
+- **Free 50-Domain Benchmark JSON Endpoint**: `https://pricing-api.tryouraitools.com/v1/feed/sample`
+- **OpenAPI 3.1 Spec**: `https://pricing-api.tryouraitools.com/openapi.json`
 - **Apify Store Pay-Per-Event (PPE) Mode**: `$0.02` per audited SaaS domain (80% developer revenue share, zero infrastructure to manage)
 
 ## Key Findings from the Live 50-Domain Crawl (`2026-12-23`)
@@ -48,7 +48,7 @@ Download the complete dataset in [`data/top-50-b2b-saas-live-snapshot.json`](./d
 
 ## 1-Line Live Query (Audit Any B2B SaaS Domain Right Now)
 ```bash
-curl -s -X POST https://saas-pricing-geo-feed-api.f76560453.workers.dev/v1/audit/domain \
+curl -s -X POST https://pricing-api.tryouraitools.com/v1/audit/domain \
   -H "Content-Type: application/json" \
   -d '{"domain":"stripe.com"}'
 ```
